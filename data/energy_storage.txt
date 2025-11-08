@@ -1,0 +1,5 @@
+Energy storage technologies balance supply and demand for electricity.
+Lithium-ion batteries provide fast response times for grid stabilization.
+Pumped hydro storage stores excess energy by moving water to elevated reservoirs and generating electricity when released.
+Thermal storage captures heat for later use in industrial processes or district heating systems.
+
